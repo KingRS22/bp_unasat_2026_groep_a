@@ -1,0 +1,345 @@
+{
+  "users": [
+    {
+      "id": "usr-patient1",
+      "email": "patient@email.com",
+      "password": "123456",
+      "name": "Lisa Patiënt",
+      "role": "patient"
+    },
+    {
+      "id": "usr-doc1",
+      "email": "admin@clinic.com",
+      "password": "123456",
+      "name": "Dr. Amrita Ramdin",
+      "role": "doctor",
+      "clinicId": "clinic-gp",
+      "doctorId": "doc-ramdin"
+    }
+  ],
+  "clinics": [
+    {
+      "id": "clinic-gp",
+      "name": "Huisarts / Algemene Geneeskunde",
+      "description": "Eerste aanspreekpunt voor al uw gezondheidsvragen."
+    },
+    {
+      "id": "clinic-cardio",
+      "name": "Cardiologie",
+      "description": "Gespecialiseerd in hart- en vaatziekten."
+    },
+    {
+      "id": "clinic-derma",
+      "name": "Dermatologie / Huidarts",
+      "description": "Behandeling van huid-, haar- en nagelaandoeningen."
+    },
+    {
+      "id": "clinic-gyn",
+      "name": "Gynaecologie",
+      "description": "Zorg voor de vrouwelijke voortplantingsorganen en zwangerschappen."
+    },
+    {
+      "id": "clinic-dentist",
+      "name": "Tandheelkunde",
+      "description": "Complete mondzorg en tandheelkundige behandelingen."
+    }
+  ],
+  "doctors": [
+    {
+      "id": "doc-ramdin",
+      "name": "Dr. Amrita Ramdin",
+      "specialty": "Huisarts",
+      "clinicId": "clinic-gp",
+      "availability": {
+        "Monday": [
+          "09:00",
+          "09:30",
+          "10:00",
+          "10:30",
+          "11:00",
+          "14:00",
+          "14:30",
+          "15:00"
+        ],
+        "Tuesday": [
+          "09:00",
+          "09:30",
+          "10:00",
+          "10:30",
+          "11:00",
+          "14:00",
+          "14:30",
+          "15:00"
+        ],
+        "Wednesday": [
+          "09:00",
+          "09:30",
+          "10:00",
+          "10:30",
+          "11:00"
+        ],
+        "Thursday": [
+          "09:00",
+          "09:30",
+          "10:00",
+          "10:30",
+          "11:00",
+          "14:00",
+          "14:30",
+          "15:00"
+        ],
+        "Friday": [
+          "09:00",
+          "09:30",
+          "10:00",
+          "10:30",
+          "11:00"
+        ]
+      }
+    },
+    {
+      "id": "doc-karki",
+      "name": "Dr. S. Karkisokromo",
+      "specialty": "Cardiologie",
+      "clinicId": "clinic-cardio",
+      "availability": {
+        "Monday": [
+          "09:00",
+          "10:00",
+          "11:00"
+        ],
+        "Wednesday": [
+          "09:00",
+          "10:00",
+          "11:00",
+          "14:00",
+          "15:00"
+        ],
+        "Friday": [
+          "14:00",
+          "15:00"
+        ]
+      }
+    },
+    {
+      "id": "doc-dijk",
+      "name": "Dr. S. van Dijk",
+      "specialty": "Dermatologie",
+      "clinicId": "clinic-derma",
+      "availability": {
+        "Tuesday": [
+          "13:00",
+          "13:30",
+          "14:00",
+          "14:30",
+          "15:00"
+        ],
+        "Thursday": [
+          "10:00",
+          "10:30",
+          "11:00",
+          "13:00",
+          "13:30",
+          "14:00",
+          "14:30"
+        ]
+      }
+    },
+    {
+      "id": "doc-wijn",
+      "name": "Dr. M. Wijngaarde",
+      "specialty": "Gynaecologie",
+      "clinicId": "clinic-gyn",
+      "availability": {
+        "Monday": [
+          "13:00",
+          "13:30",
+          "14:00",
+          "14:30",
+          "15:00"
+        ],
+        "Wednesday": [
+          "09:00",
+          "09:30",
+          "10:00",
+          "10:30",
+          "11:00"
+        ],
+        "Thursday": [
+          "13:00",
+          "13:30",
+          "14:00",
+          "14:30",
+          "15:00"
+        ]
+      }
+    },
+    {
+      "id": "doc-cairo",
+      "name": "Dr. Michael Cairo",
+      "specialty": "Tandarts",
+      "clinicId": "clinic-dentist",
+      "availability": {
+        "Tuesday": [
+          "09:00",
+          "10:00",
+          "11:00",
+          "14:00",
+          "15:00"
+        ],
+        "Friday": [
+          "09:00",
+          "10:00",
+          "11:00",
+          "13:00",
+          "14:00",
+          "15:00"
+        ]
+      }
+    }
+  ],
+  "appointments": [
+    {
+      "id": "apt-1",
+      "patientId": "usr-patient1",
+      "patientName": "Lisa Patiënt",
+      "doctorId": "doc-ramdin",
+      "doctorName": "Dr. Amrita Ramdin",
+      "specialty": "Huisarts",
+      "date": "2026-06-18",
+      "timeSlot": "09:30",
+      "reason": "Lichte symptomen van vermoeidheid.",
+      "status": "approved"
+    },
+    {
+      "id": "apt-2",
+      "patientId": "usr-patient1",
+      "patientName": "Lisa Patiënt",
+      "doctorId": "doc-wijn",
+      "doctorName": "Dr. M. Wijngaarde",
+      "specialty": "Gynaecologie",
+      "date": "2026-06-24",
+      "timeSlot": "13:00",
+      "reason": "Ik wil graag een reguliere controle inplannen.",
+      "status": "pending"
+    },
+    {
+      "id": "apt-aj3515ju0",
+      "patientId": "usr-patient1",
+      "patientName": "Lisa Patiënt",
+      "doctorId": "doc-cairo",
+      "doctorName": "Dr. Michael Cairo",
+      "specialty": "Tandarts",
+      "date": "2026-11-11",
+      "timeSlot": "09:00",
+      "reason": "Test",
+      "status": "pending"
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": "rx-1",
+      "patientId": "usr-patient1",
+      "patientName": "Lisa Patiënt",
+      "doctorId": "doc-ramdin",
+      "doctorName": "Dr. Amrita Ramdin",
+      "date": "2026-06-12",
+      "medication": "Magnesium 400mg & Vitamin B12",
+      "dosage": "1 tablet per dag",
+      "instructions": "Innemen bij het ontbijt. Voldoende water drinken en rust nemen.",
+      "sentToPharmacyName": "Apotheek Self-Reliance"
+    },
+    {
+      "id": "rx-q19jmg2e3",
+      "patientId": "usr-patient1",
+      "patientName": "Lisa Patiënt",
+      "doctorId": "doc-ramdin",
+      "doctorName": "Dr. Amrita Ramdin",
+      "date": "2026-06-14",
+      "medication": "Paracetamol",
+      "dosage": "Test",
+      "instructions": "Niet elke dag innemen"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep-1",
+      "patientId": "usr-patient1",
+      "patientName": "Lisa Patiënt",
+      "doctorId": "doc-ramdin",
+      "doctorName": "Dr. Amrita Ramdin",
+      "date": "2026-06-12",
+      "content": "Patiënt vertoont lichte symptomen van vermoeidheid. Bloeddruk is normaal. Geadviseerd om rust te nemen en over twee weken terug te komen voor controle."
+    }
+  ],
+  "pharmacies": [
+    {
+      "id": "phar-1",
+      "name": "Apotheek Self-Reliance",
+      "address": "Heerenstraat 14, Paramaribo",
+      "phone": "+597 472-888"
+    },
+    {
+      "id": "phar-2",
+      "name": "Apotheek Suriname Noord",
+      "address": "Anamoestraat 22, Paramaribo",
+      "phone": "+597 453-111"
+    },
+    {
+      "id": "phar-3",
+      "name": "Kuldipsingh Apotheek",
+      "address": "Gemenelandsweg 50, Paramaribo",
+      "phone": "+597 497-222"
+    }
+  ],
+  "dossierNotes": [
+    {
+      "id": "dn-1",
+      "patientId": "usr-patient1",
+      "author": "SZF Verzekeringen Agent",
+      "date": "2026-06-13",
+      "note": "Polisstatus gevalideerd. Patiënt valt onder basisverzekering SZF-1 met volledige dekking voor consulten bij Dr. Amrita Ramdin."
+    }
+  ],
+  "chats": [
+    {
+      "id": "msg-1",
+      "patientId": "usr-patient1",
+      "doctorId": "doc-ramdin",
+      "sender": "doctor",
+      "message": "Hallo Lisa, hoe gaat het vandaag met de voorgeschreven Magnesium-kuren?",
+      "timestamp": "2026-06-13T10:00:00Z"
+    },
+    {
+      "id": "msg-2",
+      "patientId": "usr-patient1",
+      "doctorId": "doc-ramdin",
+      "sender": "patient",
+      "message": "Hallo dokter, het helpt erg goed! Ik voel me al een stuk minder vermoeid.",
+      "timestamp": "2026-06-13T10:02:00Z"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-1",
+      "patientId": "usr-patient1",
+      "patientName": "Lisa Patiënt",
+      "doctorId": "doc-ramdin",
+      "doctorName": "Dr. Amrita Ramdin",
+      "date": "2026-06-12",
+      "question": "Kan ik deze Magnesium tabletten ook innemen in combinatie met melkproducten?",
+      "answer": "Ja, dat kan wel, maar bij voorkeur neem je ze in met een glas water tijdens de maaltijd voor de beste opname.",
+      "answeredDate": "2026-06-12"
+    }
+  ],
+  "notificationPreferences": [
+    {
+      "patientId": "usr-patient1",
+      "channels": [
+        "email",
+        "push"
+      ],
+      "reminderTime": "2"
+    }
+  ]
+}
